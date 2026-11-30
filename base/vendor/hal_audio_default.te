@@ -229,4 +229,9 @@ allow hal_audio_default ccci_aud_device:chr_file rw_file_perms;
 get_prop(hal_audio_default, vendor_mtk_audio_prop)
 set_prop(hal_audio_default, vendor_mtk_audio_prop)
 
+# Date : 2023/03/07
+# Operation : Le Audio offload
+# Purpose : add permission for audio to get bluetooth performance
+get_prop(hal_audio_default, vendor_mtk_bt_perf_prop)
+
 allow hal_audio_default sysfs_headset:file r_file_perms;
