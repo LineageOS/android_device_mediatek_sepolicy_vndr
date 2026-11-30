@@ -954,6 +954,10 @@
 # OP-TEE
 /(vendor|system/vendor)/bin/hw/android\.hardware\.keymaster@4\.0-service\.optee           u:object_r:hal_keymaster_default_exec:s0
 
+# Thales StrongBox
+/(vendor|system/vendor)/bin/hw/android\.hardware\.security\.keymint-service\.strongbox-thales    u:object_r:hal_keymint_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.weaver-service\.thales                         u:object_r:hal_weaver_default_exec:s0
+
 # TrustKernel TEE
 /(vendor|system/vendor)/app/t6(/.*)?                                                                      u:object_r:tkcore_systa_file:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.gatekeeper-service\.trustkernel                         u:object_r:hal_gatekeeper_default_exec:s0
