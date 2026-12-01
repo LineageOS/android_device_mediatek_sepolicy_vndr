@@ -32,7 +32,8 @@ domain_auto_trans(epdg_wod, stroke_exec, ipsec)
 # Purpose :  handle tunnel interface
 allow epdg_wod self:tun_socket { relabelfrom relabelto create };
 allow epdg_wod tun_device:chr_file { read write ioctl open getattr };
-allow epdg_wod self:netlink_route_socket { setopt nlmsg_write read bind create nlmsg_read write getattr };
+allow epdg_wod self:netlink_route_socket { setopt nlmsg nlmsg_write read bind create nlmsg_read write getattr };
+allowxperm epdg_wod self:netlink_route_socket nlmsg { RTM_NEWLINK RTM_DELLINK };
 allow epdg_wod self:capability { net_admin kill };
 
 

@@ -46,7 +46,13 @@ allow volte_stack volte_stack_socket:sock_file write;
 # Date : 2016/06/21
 # Operation : ims_ipsec_lib performance
 # Purpose : use netlink
-allow volte_stack self:netlink_xfrm_socket { write bind create read nlmsg_write nlmsg_read};
+allow volte_stack self:netlink_xfrm_socket { write bind create read nlmsg nlmsg_write nlmsg_read };
+allowxperm volte_stack self:netlink_xfrm_socket nlmsg {
+    XFRM_MSG_NEWSA XFRM_MSG_DELSA XFRM_MSG_GETSA
+    XFRM_MSG_NEWPOLICY XFRM_MSG_DELPOLICY XFRM_MSG_GETPOLICY
+    XFRM_MSG_UPDPOLICY XFRM_MSG_UPDSA
+    XFRM_MSG_FLUSHSA XFRM_MSG_FLUSHPOLICY
+};
 
 # to NETD
 allow volte_stack netd:unix_stream_socket connectto;

@@ -26,7 +26,10 @@ allow volte_imsm_93 volte_imsa_socket:sock_file write;
 allow volte_imsm_93 ccci_device:chr_file rw_file_perms;
 
 # Purpose: Routing
-allow volte_imsm_93 self:netlink_route_socket { connect write getattr setopt read bind create nlmsg_read nlmsg_write };
+allow volte_imsm_93 self:netlink_route_socket { connect write getattr setopt read bind create nlmsg nlmsg_read nlmsg_write };
+allowxperm volte_imsm_93 self:netlink_route_socket nlmsg {
+    RTM_GETLINK RTM_NEWROUTE RTM_DELROUTE RTM_NEWRULE RTM_DELRULE
+};
 
 # Purpose: Property
 set_prop(volte_imsm_93, vendor_mtk_md_volte_prop)

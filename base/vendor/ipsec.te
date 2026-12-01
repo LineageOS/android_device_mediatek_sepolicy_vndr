@@ -55,8 +55,17 @@ allow ipsec self:tcp_socket { write getattr connect read getopt create };
 allow ipsec self:udp_socket { write bind create read setopt };
 
 # Purpose :  kernel ip/route operations
-allow ipsec self:netlink_route_socket { write nlmsg_write read bind create nlmsg_read };
-allow ipsec self:netlink_xfrm_socket { write bind create read nlmsg_write nlmsg_read };
+allow ipsec self:netlink_route_socket { write nlmsg nlmsg_write read bind create nlmsg_read };
+allowxperm ipsec self:netlink_route_socket nlmsg {
+    RTM_GETLINK RTM_NEWADDR RTM_DELADDR RTM_NEWROUTE RTM_DELROUTE RTM_NEWRULE RTM_DELRULE
+};
+allow ipsec self:netlink_xfrm_socket { write bind create read nlmsg nlmsg_write nlmsg_read };
+allowxperm ipsec self:netlink_xfrm_socket nlmsg {
+    XFRM_MSG_NEWSA XFRM_MSG_UPDSA XFRM_MSG_GETSA XFRM_MSG_DELSA XFRM_MSG_FLUSHSA
+    XFRM_MSG_ALLOCSPI XFRM_MSG_GETAE
+    XFRM_MSG_NEWPOLICY XFRM_MSG_UPDPOLICY XFRM_MSG_GETPOLICY XFRM_MSG_DELPOLICY
+    XFRM_MSG_FLUSHPOLICY
+};
 
 # Purpose :  charon read certs
 allow ipsec custom_file:dir { read open search };
