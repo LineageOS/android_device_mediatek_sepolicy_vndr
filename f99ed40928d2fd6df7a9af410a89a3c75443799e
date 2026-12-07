@@ -16,6 +16,24 @@
       "message": "Can one of you two test this on Q25 or P26 since you have TrustKernel TEE as well ?",
       "revId": "f99ed40928d2fd6df7a9af410a89a3c75443799e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "232e09e7_45863da7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15346
+      },
+      "writtenOn": "2026-12-07T13:15:42Z",
+      "side": 1,
+      "message": "is this an existing denial you are trying to fix that I should look out for?",
+      "parentUuid": "0ef4d33c_db181985",
+      "revId": "f99ed40928d2fd6df7a9af410a89a3c75443799e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
