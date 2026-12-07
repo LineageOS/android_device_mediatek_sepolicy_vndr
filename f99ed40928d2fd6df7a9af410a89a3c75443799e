@@ -52,6 +52,24 @@
       "parentUuid": "232e09e7_45863da7",
       "revId": "f99ed40928d2fd6df7a9af410a89a3c75443799e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95d9b356_40895106",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38848
+      },
+      "writtenOn": "2026-12-07T13:31:14Z",
+      "side": 1,
+      "message": "Yes. On MT6789 with TrustKernel TEE (tkcore), hal_keymint_default opens /dev/tkcoredrv (labeled tkcore_admin_device at base/vendor/file_contexts:739) and hits an enforcing AVC denial (read/write/open/ioctl on tkcore_admin_device:chr_file) unless the device tree adds this rule locally. base/vendor/hal_keymaster_default.te:33 already grants tkcore_admin_device, while hal_keymint_default.te currently only has tkcore_client_device.",
+      "parentUuid": "1a77bda9_6ce27dd9",
+      "revId": "f99ed40928d2fd6df7a9af410a89a3c75443799e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
