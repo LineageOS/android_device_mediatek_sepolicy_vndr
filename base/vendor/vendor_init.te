@@ -147,6 +147,7 @@ set_prop(vendor_init, vendor_mtk_aod_support_prop)
 # Data 2021/08/06
 # Purpose: Set the ro.vendor.bluetooth.a2dp_aac_vbr.is_disabled property
 set_prop(vendor_init, vendor_mtk_bt_aac_vbr_prop)
+set_prop(vendor_init, vendor_mtk_bt_workaround_prop)
 
 # Data 2021/09/23
 # Purpose: Set the ro.vendor.game_aisr_enable property

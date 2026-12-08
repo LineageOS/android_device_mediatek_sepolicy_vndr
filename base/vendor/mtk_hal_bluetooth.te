@@ -61,3 +61,4 @@ allow mtk_hal_bluetooth kernel:process setsched;
 # Allow ReadDefaultFstab().
 read_fstab(mtk_hal_bluetooth)
 
+get_prop(mtk_hal_bluetooth, vendor_mtk_bt_workaround_prop)
