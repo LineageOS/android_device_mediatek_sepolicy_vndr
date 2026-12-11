@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9ceeddc_5e7d19a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-11T20:02:19Z",
+      "side": 1,
+      "message": "kb and dkb are amazon partitions, this should be labeled on your tree instead",
+      "revId": "1b1b5ab2dad9fe89a6948cd647b3692a693c3a75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
