@@ -656,6 +656,8 @@
 # Key manager
 /dev/block/platform/soc/[0-9]+\.mmc/by-name/kb  u:object_r:kb_block_device:s0
 /dev/block/platform/soc/[0-9]+\.mmc/by-name/dkb u:object_r:dkb_block_device:s0
+/dev/block/by-name/kb(_[ab])?                   u:object_r:kb_block_device:s0
+/dev/block/by-name/dkb(_[ab])?                  u:object_r:dkb_block_device:s0
 
 /dev/block/by-name/proinfo                          u:object_r:nvram_device:s0
 /dev/block/by-name/nvram                            u:object_r:nvram_device:s0
@@ -697,7 +699,7 @@
 /dev/block/by-name/md1arm7(_[ab])?                  u:object_r:md_block_device:s0
 /dev/block/by-name/md3img(_[ab])?                   u:object_r:md_block_device:s0
 /dev/block/by-name/scp(_[ab])?                      u:object_r:scp_block_device:s0
-/dev/block/by-name/sspm(_[ab])?                     u:object_r:sspm_block_device:s0
+/dev/block/by-name/sspm(_[12ab])?                   u:object_r:sspm_block_device:s0
 /dev/block/by-name/spmfw(_[ab])?                    u:object_r:spmfw_block_device:s0
 /dev/block/by-name/mcupmfw(_[ab])?                  u:object_r:mcupmfw_block_device:s0
 /dev/block/by-name/mcupm(_[ab])?                    u:object_r:mcupmfw_block_device:s0
