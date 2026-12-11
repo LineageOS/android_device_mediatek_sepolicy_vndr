@@ -16,6 +16,24 @@
       "message": "kb and dkb are amazon partitions, this should be labeled on your tree instead",
       "revId": "1b1b5ab2dad9fe89a6948cd647b3692a693c3a75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5259c990_6d5b4364",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-11T20:07:22Z",
+      "side": 1,
+      "message": "Nevermind that, it seems they are only present on really old tablet SoCs, but the format should follow the rest of the labelled partitions (eg: (_[ab])?) here",
+      "parentUuid": "b9ceeddc_5e7d19a8",
+      "revId": "1b1b5ab2dad9fe89a6948cd647b3692a693c3a75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
