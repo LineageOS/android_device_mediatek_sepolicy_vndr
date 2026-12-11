@@ -34,6 +34,24 @@
       "parentUuid": "b9ceeddc_5e7d19a8",
       "revId": "1b1b5ab2dad9fe89a6948cd647b3692a693c3a75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce678f39_b5b13943",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32620
+      },
+      "writtenOn": "2026-12-11T20:07:45Z",
+      "side": 1,
+      "message": "They\u0027re not actually Amazon partitions. I\u0027ve seen them on other MTK devices.\n\nOn another note, this commit lacks the `Assisted-by: LLM` tag. I\u0027d also shorten the description a bit, as it includes a lot of unnecessary details in my opinion.",
+      "parentUuid": "b9ceeddc_5e7d19a8",
+      "revId": "1b1b5ab2dad9fe89a6948cd647b3692a693c3a75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
