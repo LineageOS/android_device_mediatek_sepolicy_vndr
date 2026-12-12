@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9020449_44ebddc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32222
+      },
+      "writtenOn": "2026-12-12T15:58:30Z",
+      "side": 1,
+      "message": "Two things:\n- I would appreciate if you at least wrote the commit message yourself. A fully AI commit message doesn\u0027t give the best impression that you *actually understand* what the change does and what its for.\n- Did you investigate whether MediaTek themselves hit the same issue in newer vendors / kernels, and if so, what fix did they use?",
+      "revId": "dfb16022d020dc2006a63ce6168b81fb15419a1c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
