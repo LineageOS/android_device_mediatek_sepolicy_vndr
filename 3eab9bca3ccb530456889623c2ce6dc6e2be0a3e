@@ -50,6 +50,23 @@
       "message": "Done in ps2 - tag added, message trimmed; ps3 is the single line.",
       "revId": "3eab9bca3ccb530456889623c2ce6dc6e2be0a3e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ab888f1_d19a379f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39005
+      },
+      "writtenOn": "2026-12-14T16:04:52Z",
+      "side": 1,
+      "message": "ps3 is the sspm(_[12ab])? line alone (1 insertion, 1 deletion), subject amended to match. Could you re-score?",
+      "revId": "3eab9bca3ccb530456889623c2ce6dc6e2be0a3e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
