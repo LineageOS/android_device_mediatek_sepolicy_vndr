@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ba3b326_72e7b523",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39005
+      },
+      "writtenOn": "2026-12-14T16:04:46Z",
+      "side": 1,
+      "message": "Agreed - ps3 drops them. On the live build (CP2A.260605.016, Enforcing, root adb) kb and dkb are already labeled (kb_block_device:s0 / dkb_block_device:s0) from the device tree, and nothing in this repo matches the plain by-name/kb form, so keeping them here would give Multiple same specifications.",
+      "revId": "3eab9bca3ccb530456889623c2ce6dc6e2be0a3e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
