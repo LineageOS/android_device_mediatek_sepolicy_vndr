@@ -697,7 +697,7 @@
 /dev/block/by-name/md1arm7(_[ab])?                  u:object_r:md_block_device:s0
 /dev/block/by-name/md3img(_[ab])?                   u:object_r:md_block_device:s0
 /dev/block/by-name/scp(_[ab])?                      u:object_r:scp_block_device:s0
-/dev/block/by-name/sspm(_[ab])?                     u:object_r:sspm_block_device:s0
+/dev/block/by-name/sspm(_[12ab])?                   u:object_r:sspm_block_device:s0
 /dev/block/by-name/spmfw(_[ab])?                    u:object_r:spmfw_block_device:s0
 /dev/block/by-name/mcupmfw(_[ab])?                  u:object_r:mcupmfw_block_device:s0
 /dev/block/by-name/mcupm(_[ab])?                    u:object_r:mcupmfw_block_device:s0
