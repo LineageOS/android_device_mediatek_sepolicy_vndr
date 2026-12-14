@@ -16,6 +16,23 @@
       "message": "Agreed - ps3 drops them. On the live build (CP2A.260605.016, Enforcing, root adb) kb and dkb are already labeled (kb_block_device:s0 / dkb_block_device:s0) from the device tree, and nothing in this repo matches the plain by-name/kb form, so keeping them here would give Multiple same specifications.",
       "revId": "3eab9bca3ccb530456889623c2ce6dc6e2be0a3e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29bf8d36_5c63bc56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39005
+      },
+      "writtenOn": "2026-12-14T16:04:48Z",
+      "side": 1,
+      "message": "Done in ps2; ps3 keeps only the sspm line. 1/2 are needed because trona\u0027s partition is literally sspm_1 (mmcblk0p12) - sspm(_[ab])? does not match it and it stays block_device:s0 on the live build.",
+      "revId": "3eab9bca3ccb530456889623c2ce6dc6e2be0a3e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
