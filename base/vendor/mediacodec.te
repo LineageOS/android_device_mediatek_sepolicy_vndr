@@ -203,6 +203,7 @@ hal_client_domain(mediacodec, hal_mtk_codecservice)
 # Purpose : SVP module operates TEEI
 hal_client_domain(mediacodec, hal_teei_capi)
 allow mediacodec teei_client_device:chr_file rw_file_perms;
+allow mediacodec mitee_client_device:chr_file rw_file_perms;
 
 # Date : WK19.44
 # Purpose: Android Migration for D2+ Encoder
