@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfea8521_18eefe0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2027-01-02T12:57:34Z",
+      "side": 1,
+      "message": "Needed by OP-TEE, which is what MiTEE is based on, hence the name.",
+      "revId": "d3a51a287f92e209a6fba77baa700e85eeb3cb11",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
